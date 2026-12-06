@@ -1,0 +1,302 @@
+[
+ {
+  "id": 1,
+  "name": "방탄소년단",
+  "commons_file": "BTS during a White House press conference May 31, 2022 (cropped).jpg",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 2,
+  "name": "BLACKPINK",
+  "commons_file": "Blackpink Coachella 2023 02 (cropped).jpg",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 3,
+  "name": "NewJeans",
+  "commons_file": "NewJeans 2023 MelonMusicAwards composite.jpg",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 4,
+  "name": "Stray Kids",
+  "commons_file": "Stray Kids at Incheon Airport, May 3, 2024.png",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 5,
+  "name": "세븐틴",
+  "commons_file": "Seventeen Carat Land 24.jpg",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 6,
+  "name": "aespa",
+  "commons_file": "Aespa 10.jpg",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 7,
+  "name": "IVE",
+  "commons_file": "Ive at the 40th Golden Disc Awards, January 10, 2026 (2).png",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 8,
+  "name": "TWICE",
+  "commons_file": "Twice 260618.jpg",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 9,
+  "name": "ENHYPEN",
+  "commons_file": "ENHYPEN at EVERGREEN ENERGY 2023.png",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 10,
+  "name": "LE SSERAFIM",
+  "commons_file": "르세라핌(LE SSERAFIM) 뮤직뱅크 출근길, 비주얼 파라다이스 LE SSERAFIM Music Bank (4K) 03.png",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 11,
+  "name": "투모로우바이투게더",
+  "commons_file": "Tomorrow X Together at a Dior event, April 18, 2025.png",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 12,
+  "name": "(여자)아이들",
+  "commons_file": "20241130 (G)I-dle MMA 2024 Red Carpet.jpg",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 13,
+  "name": "에이티즈",
+  "commons_file": "220728 에이티즈 ATEEZ.png",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 14,
+  "name": "ZEROBASEONE",
+  "commons_file": "230513 ZEROBASEONE (ZB1).jpg",
+  "why": "문서 대표 이미지 없음 → 공항 출국 사진(카테고리 Zerobaseone) 사람 확인"
+ },
+ {
+  "id": 15,
+  "name": "라이즈",
+  "commons_file": "Riize at the 2024 Melon Music Awards-2.png",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 16,
+  "name": "TWS",
+  "commons_file": "TWS at the 2024 Melon Music Awards.png",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 17,
+  "name": "아일릿",
+  "commons_file": "Illit in January 2026.png",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 18,
+  "name": "베이비몬스터",
+  "commons_file": "BabyMonster at SBS Radio on 20240428.jpg",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 19,
+  "name": "NMIXX",
+  "commons_file": "11092026 NMIXX Airport Departure 3.jpg",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 20,
+  "name": "Red Velvet",
+  "commons_file": "레드벨벳(Red Velvet) 케이콘 재팬 2024 레드카펫 KCON JAPAN 2024 (1).jpg",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 21,
+  "name": "EXO",
+  "commons_file": "Exo monster 160618 suwon.png",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 22,
+  "name": "아이유",
+  "commons_file": "IU at the Estée Lauder launch event, 26 February 2026 (10).png",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 23,
+  "name": "태연",
+  "commons_file": "230609 Kim Tae Yeon (김태연).png",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 24,
+  "name": "DAY6",
+  "commons_file": "180628 Day6.jpg",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 25,
+  "name": "QWER",
+  "commons_file": "251025 QWER.jpg",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 26,
+  "name": "KISS OF LIFE",
+  "commons_file": "KISS OF LIFE at Lose Yourself showcase.png",
+  "why": "문서 대표 이미지 없음 → 쇼케이스 사진(카테고리 Kiss of Life in 2024) 사람 확인"
+ },
+ {
+  "id": 27,
+  "name": "BOYNEXTDOOR",
+  "commons_file": "230602 BOYNEXTDOOR (보이넥스트도어).jpg",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 28,
+  "name": "FIFTY FIFTY",
+  "commons_file": "Fifty Fifty 2024 Billboard K Power 100.png",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 29,
+  "name": "NCT 127",
+  "commons_file": "181012 NCT127 KBS '뮤직뱅크' 리허설 출근길 직캠 영상 02.png",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 30,
+  "name": "NCT DREAM",
+  "commons_file": "NCT Dream at MMA 2023.jpg",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 31,
+  "name": "샤이니",
+  "commons_file": "(Marie Claire Korea) We, SHINee - Video 46s.jpg",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 32,
+  "name": "ITZY",
+  "commons_file": "251110 ITZY.png",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 33,
+  "name": "STAYC",
+  "commons_file": "STAYC Metamorphic Showcase 240701.jpg",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 34,
+  "name": "TREASURE",
+  "commons_file": "20230806 TREASURE (트레저).jpg",
+  "why": "전문검색 1순위는 중세 은화 유물 → 카테고리 Treasure (musical group) 사진으로 교체"
+ },
+ {
+  "id": 35,
+  "name": "CRAVITY",
+  "commons_file": "Cravity at Ara Serie in May 2020.png",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 36,
+  "name": "Kep1er",
+  "commons_file": "Kep1er Nov'24 (cropped).png",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 37,
+  "name": "GOT7",
+  "commons_file": "Got7 cheering video for JYPE 16th audition 01.jpg",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 38,
+  "name": "몬스타엑스",
+  "commons_file": "MonstaX in Golden Disc Awards 2019.jpg",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 39,
+  "name": "BTOB",
+  "commons_file": "BTOB打歌舞台昌燮高喊No War 全網淚目狂讚真男人.png",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 40,
+  "name": "MAMAMOO",
+  "commons_file": "Mamamoo (55536524090).jpg",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 41,
+  "name": "오마이걸",
+  "commons_file": "Oh My Girl at Golden Hourglass showcase on 250723 (1).png",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 42,
+  "name": "Dreamcatcher",
+  "commons_file": "Dreamcatcher - Royal Ontario Museum (40194857691).jpg",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 43,
+  "name": "tripleS",
+  "commons_file": "TripleS 250512.jpg",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 44,
+  "name": "KATSEYE",
+  "commons_file": "Katseye at Wango Tango 2025 (cropped).jpg",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 45,
+  "name": "MEOVV",
+  "commons_file": "Meovv 250512.jpg",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 46,
+  "name": "AKMU",
+  "commons_file": "160505 AKMU 01.png",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 47,
+  "name": "선미",
+  "commons_file": "Wonder Girls080103 4R.jpg",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 48,
+  "name": "ASTRO",
+  "commons_file": "Astro in Sept 2017.png",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 49,
+  "name": "KARD",
+  "commons_file": "190412 카드.jpg",
+  "why": "문서 대표 이미지(T-68 1단계 표)"
+ },
+ {
+  "id": 50,
+  "name": "TEMPEST",
+  "commons_file": "230907 Tempest.jpg",
+  "why": "전문검색은 로댕 조각·셰익스피어 → 카테고리 TEMPEST 밴드 사진으로 교체"
+ }
+]

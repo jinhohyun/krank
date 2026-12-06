@@ -142,5 +142,60 @@ class TestKRankGlobal(unittest.TestCase):
             source = str(credit.get("source_url", ""))
             self.assertTrue(source.startswith("https://commons.wikimedia.org/wiki/File:"), source)
 
+    def test_11_photo_credits_regression(self):
+        """2단계 반입 뒤 회귀 — 출처·용량·중복·스톡 잔존을 저장소 안에서만 검사한다(T-20261206-99).
+
+        test_10 은 "50장이 있고 출처가 붙었다"까지만 본다. 이 테스트는 그 뒤에 조용히
+        되돌아가기 쉬운 것들을 고정한다: Unsplash 스톡 URL 복귀, 원본 대용량 커밋,
+        같은 사진 재사용, 파일과 credits 불일치, 자유 라이선스 밖 표기.
+        """
+        import hashlib
+        import re
+
+        allowed = re.compile(
+            r"^(public domain|pd|cc0|cc by( |-sa)?[ -]?\d(\.\d)?( [a-z]{2})?|cc by-sa \d(\.\d)? [a-z]{2})$",
+            re.I,
+        )
+        seed = json.loads(Path("seed_data.json").read_text(encoding="utf-8"))
+        credits = json.loads((Path("static") / "photo_credits.json").read_text(encoding="utf-8"))["credits"]
+
+        self.assertEqual(len(seed), 50, "seed must keep 50 artists")
+        self.assertEqual(len(credits), 50, "one credit per artist")
+        self.assertEqual(sorted(int(c["id"]) for c in credits), list(range(1, 51)), "credit ids must be 1..50 once each")
+        self.assertEqual(sorted(int(a["id"]) for a in seed), list(range(1, 51)), "artist ids must be 1..50 once each")
+
+        by_id = {int(c["id"]): c for c in credits}
+        files = {}
+        for artist in seed:
+            url = str(artist.get("photo_url", ""))
+            self.assertTrue(url.startswith("/static/artists/"), "stock or remote photo_url survived: " + url)
+            self.assertNotIn("unsplash", url.lower())
+            path = Path(url.lstrip("/"))
+            self.assertTrue(path.is_file(), url)
+            size = path.stat().st_size
+            self.assertGreater(size, 10_000, url)
+            self.assertLess(size, 600_000, "original committed instead of resized: " + url)
+            self.assertEqual(path.read_bytes()[:2], b"\xff\xd8", "not a JPEG: " + url)
+            self.assertNotIn(url, files, "two artists share one photo: " + url)
+            files[url] = int(artist["id"])
+
+            credit = by_id[int(artist["id"])]
+            self.assertEqual(credit.get("file"), url.lstrip("/"), "credit file must match photo_url")
+            self.assertTrue(allowed.match(str(credit.get("license", ""))), credit.get("license"))
+            self.assertNotRegex(str(credit.get("author", "")), r"^\s*$", "author empty")
+            self.assertTrue(str(credit.get("source_url", "")).startswith("https://commons.wikimedia.org/wiki/File:"))
+            if "sha256" in credit:
+                self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(), credit["sha256"], "file changed under credits: " + url)
+
+        self.assertEqual(len(files), 50, "50 distinct photo files")
+        self.assertEqual(len(list((Path("static") / "artists").glob("*.jpg"))), 50, "no orphan photo files")
+
+        # CC BY 의무 — 저작자·라이선스·원본 주소가 사용자에게 닿아야 한다(방법론 페이지에 정적 렌더)
+        page = (Path("static") / "methodology.html").read_text(encoding="utf-8")
+        for credit in credits:
+            self.assertIn(credit["source_url"], page, "attribution not on methodology page: " + str(credit["id"]))
+            self.assertIn(credit["author"], page)
+        self.assertIn('id="photoCredits"', page)
+
 if __name__ == "__main__":
     unittest.main()

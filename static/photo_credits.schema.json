@@ -2,9 +2,12 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://k-rank.local/schemas/photo_credits.schema.json",
   "title": "K-Rank photo credits",
-  "description": "static/artists/ 사진 50장의 출처. test_krank.py::test_10 과 scripts/check_photo_credits.py 가 이 모양을 전제한다. 자유 라이선스(PD·CC0·CC BY·CC BY-SA)가 명시된 Commons 파일만 들어간다.",
+  "description": "static/artists/ 사진 50장의 출처. test_krank.py::test_10·test_11 과 scripts/check_photo_credits.py·scripts/build_artist_photos.py 가 이 모양을 전제한다. 자유 라이선스(PD·CC0·CC BY·CC BY-SA)가 명시된 Commons 파일만 들어간다. v1 필수 5개(id·file·author·license·source_url)는 그대로이고, 2단계가 artist·commons_file·modified·sha256·bytes 를 선택 필드로 더했다(추가해도 v1 은 유효).",
   "type": "object",
-  "required": ["version", "credits"],
+  "required": [
+    "version",
+    "credits"
+  ],
   "additionalProperties": false,
   "properties": {
     "version": {
@@ -18,7 +21,13 @@
       "description": "아티스트 50명과 1:1. 순서는 artists.id 오름차순.",
       "items": {
         "type": "object",
-        "required": ["id", "file", "author", "license", "source_url"],
+        "required": [
+          "id",
+          "file",
+          "author",
+          "license",
+          "source_url"
+        ],
         "additionalProperties": false,
         "properties": {
           "id": {
@@ -39,8 +48,8 @@
           "license": {
             "type": "string",
             "minLength": 1,
-            "pattern": "^(Public domain|PD[^ ]*|CC0[^ ]*|CC BY( -SA)? [0-9.]+( [A-Za-z]{2})?)$",
-            "description": "Commons extmetadata LicenseShortName 원문. 자유 라이선스만."
+            "pattern": "^(Public domain|PD[^ ]*|CC0[^ ]*|CC BY(?:[ -]SA)? [0-9.]+(?: [A-Za-z]{2})?)$",
+            "description": "Commons extmetadata LicenseShortName 원문. 자유 라이선스만. 실제 표기는 'CC BY-SA 2.0 kr' 처럼 하이픈을 쓴다(1단계 패턴은 공백만 허용해 이 한 건을 거부했다 — T-20261206-99 에서 수정)."
           },
           "license_url": {
             "type": "string",
@@ -51,6 +60,31 @@
             "type": "string",
             "pattern": "^https://commons\\.wikimedia\\.org/wiki/File:",
             "description": "파일 문서 URL. 이 접두가 아니면 test_10 이 실패한다."
+          },
+          "artist": {
+            "type": "string",
+            "minLength": 1,
+            "description": "2단계(선택). 아티스트 표시 이름. 방법론 페이지 출처 목록에 쓴다."
+          },
+          "commons_file": {
+            "type": "string",
+            "minLength": 1,
+            "description": "2단계(선택). Commons 원본 파일명(File: 제외). 출처 재확인용."
+          },
+          "modified": {
+            "type": "string",
+            "minLength": 1,
+            "description": "2단계(선택). 저장본이 원본과 다른 점(예: 'resized 800px jpeg q82'). 2차적 저작물 표시."
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$",
+            "description": "2단계(선택). 저장 파일의 sha256. 파일이 조용히 바뀌면 test_11 이 잡는다."
+          },
+          "bytes": {
+            "type": "integer",
+            "minimum": 10001,
+            "description": "2단계(선택). 저장 파일 크기(바이트)."
           }
         }
       }
